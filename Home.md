@@ -28,11 +28,11 @@ Typically code along these lines should suffice:
 Like most components your code can call the `GetComponent` function to get a reference to the visibility manager.
 
 ### Properties
-Player: A transform that denotes the position of the observer.
+**Player:** A transform that denotes the position of the observer.
 
-Intersect Compute: A computer shader that is used to calculate the large number of line intersection calculations required. The default (and currently only) shader that does this work is the LineIntersectComputeShader.
+**Intersect Compute**: A computer shader that is used to calculate the large number of line intersection calculations required. The default (and currently only) shader that does this work is the LineIntersectComputeShader.
 
-Mesh Filter: Renders the visibility polygon _Not yet implemented_
+**Mesh Filter:** Renders the visibility polygon _Not yet implemented_
 
 
 
