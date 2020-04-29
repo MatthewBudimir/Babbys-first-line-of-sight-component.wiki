@@ -1,7 +1,7 @@
 # Welcome to the Babby's first line of sight component wiki!
 
 ## Why does this exist
-As the title suggests this is Babby's first attempt to create a module which solves a problem in unity. This wasn't created with a specific project in mind though it does favour projects with mechanically flat environments such as Action RPGs, Grid-based tactics games, RTS games etc.  
+As the title suggests this is Babby's first attempt to create a module which solves a problem in unity. This wasn't created with a specific project in mind though it does favour projects with mechanically flat environments such as Action RPGs, Grid-based tactics games, RTS games etc. 
 
 ## Use case
 The Visibility Manager is a component that when given a set of geometry, generates a set of triangles which are later used for queries to determine whether visibility is possible or not. For most applications users will be better off using Raycast to quickly determine line of sight, however Visibility Manager can offer a vast improvement in performance if the following conditions are met:
